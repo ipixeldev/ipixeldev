@@ -1,33 +1,31 @@
 ![MasterHead](https://i.imgur.com/RbvJIOU.gif)
-<h1 align="center">Hi 👋, I'm iPixelDev</h1>
-<h3 align="center">I am a Software Engineering student.</h3>
 
-<img align="right" alt="Coding" width="400" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExNG56dWN6OGFiNjdjeGtmcWMyaDZ0cDFlNXI5NmhnajRvN3k3MnNpaCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qgQUggAC3Pfv687qPC/giphy.gif">
+# Amrou Al-Mfalani · iPixelDev
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=amr1sy&label=Profile%20views&color=0e75b6&style=flat" alt="amr1sy" /> </p>
+I'm a final-year Software Engineering student at Jönköping University. I build mobile apps and developer tools, from an iPhone IDE with Git and a terminal to cross-platform apps for football fans and hourly workers.
 
-<p align="left"> <a href="https://twitter.com/ipixeldev" target="blank"><img src="https://img.shields.io/twitter/follow/ipixeldev?logo=twitter&style=for-the-badge" alt="amrmafalani" /></a> </p>
+[Portfolio](https://iamr.dev/) · [LinkedIn](https://www.linkedin.com/in/ipixeldev/) · [X](https://x.com/ipixeldev) · [Email](mailto:amrmafalani@yahoo.com)
 
-- 🔭 I’m currently working on **Swift, Kotlin,Python, C++ and Flutter**
+## Selected work
 
-- 📫 Reach me at **amrmafalani@yahoo.com**
+| Project | What I built | Where to try it |
+| :--- | :--- | :--- |
+| **Codey IDE** | On-device development environment for iPhone and iPad with a code editor, project workspaces, terminal, and Git. | [App Store](https://apps.apple.com/us/app/codey-ide/id6793331841) |
+| **ABU3MEER League** | Flutter client project for football fans, with match predictions, video challenges, and XP leaderboards. **10K+ downloads on Google Play.** | [Google Play](https://play.google.com/store/apps/details?id=com.abu3meer.app) · [App Store](https://apps.apple.com/sa/app/abu-3meer-league/id6808717649) |
+| **ArbetsTid** | iOS app for hourly workers to log shifts, estimate pay, and export reports. | [App Store](https://apps.apple.com/se/app/arbetstid/id6773102171) |
+| **DoTask** | Team task board with collaboration and analytics, built with React, TypeScript, and Supabase. | [Live demo](https://do-task-green.vercel.app/) |
 
-- 📄 Know more about me: [iamr.dev](https://iamr.dev/)
-  
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/iPixelDev" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="amrmafalani" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/iPixelDev" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="amrmafalani" height="30" width="40" /></a>
-<a href="https://fb.com/amr1sy" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="amr1sy" height="30" width="40" /></a>
-<a href="https://instagram.com/amrmafalani" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="amrmafalani" height="30" width="40" /></a>
-</p>
+[More projects, including a Bluetooth-controlled robot](https://iamr.dev/projects.html)
 
+## What I build with
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://developer.apple.com/swift/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" alt="swift" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> </a> </p>
+- **Mobile:** Swift, SwiftUI, Flutter, Dart, Kotlin
+- **Web & backend:** React, TypeScript, Node.js, PostgreSQL, Firebase, Supabase
+- **Developer tools:** Git, GitHub Actions, Monaco Editor, libgit2
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ipixeldev&show_icons=true&locale=en&layout=compact" alt="ipixeldev" /></p>
+## GitHub at a glance
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ipixeldev&show_icons=true&locale=en" alt="ipixeldev" /></p>
+[![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fipixeldev&query=%24.public_repos&label=Public%20repos&style=flat-square&color=0969da)](https://github.com/ipixeldev?tab=repositories)
+[![GitHub followers](https://img.shields.io/github/followers/ipixeldev?label=GitHub%20followers&style=flat-square&color=8250df)](https://github.com/ipixeldev?tab=followers)
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ipixeldev&" alt="ipixeldev" /></p>
+[View contribution activity](https://github.com/ipixeldev#year-list-container)
